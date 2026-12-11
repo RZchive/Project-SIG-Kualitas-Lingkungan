@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
-    "@turf/turf": "^7.4.0",
+    "@turf/turf": "^7.5.1",
     "ol": "latest"
   }
 }
