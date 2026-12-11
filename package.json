@@ -9,7 +9,7 @@
     "migrate:supabase": "node --env-file=.env.local scripts/migrate-supabase.js"
   },
   "devDependencies": {
-    "vite": "^8.3.4"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
